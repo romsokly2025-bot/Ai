@@ -1,0 +1,5 @@
+{
+  "name": "LY.Ai",
+  "description": "AI-powered document converter supporting Text, Image, and PDF to Word. Features Khmer and English support with multiple AI models.",
+  "requestFramePermissions": []
+}
